@@ -1,1 +1,1 @@
-# [Arduino MKR WiFi 1010](https://github.com/PitPietro/arduino-mkr-wifi-1010)
+<h2 style="text-align:center"><a href="https://github.com/PitPietro/arduino-mkr-wifi-1010">Arduino MKR WiFi 1010</a></h2>
