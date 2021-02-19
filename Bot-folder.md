@@ -1,16 +1,14 @@
-# bot :robot:
+:robot:
 
-## Discord
+# Discord
 
-### discord_hello_world
+## discord_hello_world
 
 It contains a simple Discord Bot. The header comment should be enough exhaustive, but let's add some images. 
 
 Open your server and go to `Server Settings > Integrations > Webhooks`:
 
 ![bot img 1](https://github.com/PitPietro/arduino-mkr-wifi-1010/blob/main/docs/discord_hello_world_1.png)
-
-
 
 In my case, I called the bot as the famous musician  **John Bon Jovi**
 
@@ -33,29 +31,29 @@ Press on `Copy Webhook URL` and create the file `arduino_secrets.h` as follow:
 
 ```
 
-## Telegram
+# Telegram
 
-### UniversalTelegramBot
+## UniversalTelegramBot
 
-#### echo_bot
+### echo_bot
 
 `cd bot/Telegram/UniversalTelegramBot/echo_bot/`
 
 Telegram bot which replies to all the text message you send to him.
 
-#### LED_on_off_bot
+### LED_on_off_bot
 
 `cd bot/Telegram/UniversalTelegramBot/LED_on_off_bot`
 
 Switch ON or OFF the built-in LED of the board.
 
-#### reply_keyboard_markup
+### reply_keyboard_markup
 
 `cd bot/Telegram/UniversalTelegramBot/reply_keyboard_markup`
 
 Use the Telegram's **keyboard markup** to communicate with the bot. 
 
-#### send_logo_photo_from_URL
+### send_logo_photo_from_URL
 
 `cd bot/Telegram/UniversalTelegramBot/send_logo_photo_from_URL`
 
