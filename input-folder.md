@@ -1,16 +1,23 @@
-# input
+# Table of content
+- [distance](#distance)
+  - [basic_SR04](#basic_sr04)
+- [potentiometer](#potentiometer)
+  - [map_value](#map_value)
+  - [voltage_test](#voltage_test)
+- [temperature](#temperature)
+  - [basic_thermometer](#basic_thermometer)
 
-## distance
+# distance
 
-#### basic_SR04
+## basic_SR04
 
 `cd input/distance/basic_SR04`
 
 Test the SR04 sensor.
 
-## potentiometer
+# potentiometer
 
-### map_value
+## map_value
 
 `cd input/potentiometer/map_value`
 
@@ -34,15 +41,15 @@ map(value, fromLow, fromHigh, toLow, toHigh)
 
 The mapped value.
 
-### voltage_test
+## voltage_test
 
 `cd input/potentiometer/voltage_test`
 
 Evaluates the voltage (from `0V` to `5V`) that the board receive and interprets as a value from 0 to 1023.
 
-## temperature
+# temperature
 
-### basic_thermometer
+## basic_thermometer
 
 `cd input/temperature/basic_thermometer`
 
