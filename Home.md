@@ -1,4 +1,4 @@
-Welcome to the arduino-mkr-wifi-1010 wiki!
+Welcome to the <code>[arduino-mkr-wifi-1010](https://github.com/PitPietro/arduino-mkr-wifi-1010)</code> wiki!
 
 ## Folders
 - [bot](https://github.com/PitPietro/arduino-mkr-wifi-1010/wiki/Bot-folder)
