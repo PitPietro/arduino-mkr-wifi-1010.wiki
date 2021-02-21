@@ -81,37 +81,43 @@ Notes with dot:
 
 <tr>
 <td>dotted whole note</td>
-<td> <code> 1000 * 3/2 = 1000 / (2/3) = (1000 / 1) + (1000 / 2) </code> </td>
-<td> <code> 1500 </code> </td>
+<td> <code> 4000 * 3/2 = 4000 / (2/3) = (4000 / 1) + (4000 / 2) </code> </td>
+<td> <code> 6000 </code> </td>
 </tr>
 
 <tr>
 <td>dotted half note</td>
-<td> <code> 1000 * 3/4 = 1000 / (4/3) = (1000 / 2) + (1000 / 4) </code> </td>
-<td> <code> 750 </code> </td>
+<td> <code> 4000 * 3/4 = 4000 / (4/3) = (4000 / 2) + (4000 / 4) </code> </td>
+<td> <code> 3000 </code> </td>
 </tr>
 
 <tr>
 <td>dotted quarter note</td>
-<td> <code> 1000 * 3/8 = 1000 / (8/3) = (1000 / 4) + (1000 / 8) </code> </td>
-<td> <code> 375 </code> </td>
+<td> <code> 4000 * 3/8 = 4000 / (8/3) = (4000 / 4) + (4000 / 8) </code> </td>
+<td> <code> 1500 </code> </td>
 </tr>
 
 <tr>
 <td>dotted eighth note</td>
-<td> <code> 1000 * 3/16 = 1000 / (16/3) = (1000 / 8) + (1000 / 16) </code> </td>
-<td> <code> 187.50 </code> </td>
+<td> <code> 4000 * 3/16 = 4000 / (16/3) = (4000 / 8) + (4000 / 16) </code> </td>
+<td> <code> 750 </code> </td>
 </tr>
 
 <tr>
 <td>dotted sixteenth note</td>
-<td> <code> 1000 * 3/32 = 100 / (32/3) = (1000 / 16) + (1000 / 32) </code> </td>
-<td> <code> 93.75 </code> </td>
+<td> <code> 4000 * 3/32 = 100 / (32/3) = (4000 / 16) + (4000 / 32) </code> </td>
+<td> <code> 375 </code> </td>
 </tr>
 
 <tr>
 <td>dotted thirty-two note</td>
-<td> <code> 1000 * 3/64 = 1000 / (64/3) = (1000 / 32) + (1000 / 64) </code> </td>
-<td> <code> 46.875 </code> </td>
+<td> <code> 4000 * 3/64 = 4000 / (64/3) = (4000 / 32) + (4000 / 64) </code> </td>
+<td> <code> 187.5 </code> </td>
+</tr>
+
+<tr>
+<td>dotted sixty-four note</td>
+<td> <code> 4000 * 3/128 = 4000 / (128/3) = (4000 / 64) + (4000 / 128) </code> </td>
+<td> <code> 93.75 </code> </td>
 </tr>
 </table>
