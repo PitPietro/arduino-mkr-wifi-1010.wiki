@@ -14,7 +14,11 @@ Test the buzzer my making "blink" it.
 `cd output/buzzer/play_melody`
 
 Play the melody you want by specifying the note (from the constants in `musical-notes.h`) and the length.
-Assuming the base time of 4/4, and that `1000 ms = 1 sec = 60 BPM` (Beats per Minutes), the notes' length are:
+Assuming that:
+1. the base time of 4/4
+2. `4'000 ms = 4 seconds = 1 second * 4 musical measures = 60 BMP` (Beats per Minutes)
+
+Then, the notes' length are:
 
 <table>
 <tr>
@@ -25,38 +29,44 @@ Assuming the base time of 4/4, and that `1000 ms = 1 sec = 60 BPM` (Beats per Mi
 
 <tr>
 <td>whole note</td>
-<td> <code> 1000 / 1 </code> </td>
-<td> <code> 1000 </code> </td>
+<td> <code> 4000 * 1 = 4000 / 1 </code> </td>
+<td> <code> 4000 </code> </td>
 </tr>
 
 <tr>
 <td>half note</td>
-<td> <code> 1000 / 2 </code> </td>
-<td> <code> 500 </code> </td>
+<td> <code> 4000 * (1/2) = 4000 / 2 </code> </td>
+<td> <code> 2000 </code> </td>
 </tr>
 
 <tr>
 <td>quarter note</td>
-<td> <code> 1000 / 4 </code> </td>
-<td> <code> 250 </code> </td>
+<td> <code> 4000 * (1/4) = 4000 / 4 </code> </td>
+<td> <code> 1000 </code> </td>
 </tr>
 
 <tr>
 <td>eighth note</td>
-<td> <code> 1000 / 8 </code> </td>
-<td> <code> 125 </code> </td>
+<td> <code> 4000 * (1/8) = 4000 / 8 </code> </td>
+<td> <code> 500 </code> </td>
 </tr>
 
 <tr>
 <td>sixteenth note</td>
-<td> <code> 1000 / 16 </code> </td>
-<td> <code> 62.5 </code> </td>
+<td> <code> 4000 * (1/16) = 4000 / 16 </code> </td>
+<td> <code> 250 </code> </td>
 </tr>
 
 <tr>
 <td>thirty-two note</td>
-<td> <code> 1000 / 32 </code> </td>
-<td> <code> 32.25 </code> </td>
+<td> <code> 4000 * (1/32) = 4000 / 32 </code> </td>
+<td> <code> 125 </code> </td>
+</tr>
+
+<tr>
+<td>sixty-four note</td>
+<td> <code> 4000 * (1/64) = 4000 / 64 </code> </td>
+<td> <code> 62.5 </code> </td>
 </tr>
 
 </table>
