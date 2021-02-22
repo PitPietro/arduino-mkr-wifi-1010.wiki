@@ -58,7 +58,7 @@ Then, the notes' length are:
 </tr>
 
 <tr>
-<td>thirty-two note</td>
+<td>thirty-second note</td>
 <td> <code> 4000 * (1/32) = 4000 / 32 </code> </td>
 <td> <code> 125 </code> </td>
 </tr>
@@ -110,7 +110,7 @@ Notes with dot:
 </tr>
 
 <tr>
-<td>dotted thirty-two note</td>
+<td>dotted thirty-second note</td>
 <td> <code> 4000 * 3/64 = 4000 / (64/3) = (4000 / 32) + (4000 / 64) </code> </td>
 <td> <code> 187.5 </code> </td>
 </tr>
