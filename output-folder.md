@@ -13,9 +13,24 @@ Test the buzzer my making "blink" it.
 
 `cd output/buzzer/play_melody`
 
+Assuming a base time of `4/4`, the notes' names and time are:
+
+|  American            |  British             |   time   |
+|----------------------|----------------------|----------|
+|  whole note          |  semibreve           |  `4/4`   |
+|  half note           |  minim               |  `2/4`   |
+|  quarter note        |  crotchet            |  `1/4`   |
+|  eighth note         |  quaver              |  `1/8`   |
+|  sixteenth note      |  semiquaver          |  `1/16`  |
+|  thirty-second note  |  demisemiquaver      |  `1/32`  |
+|  sixty-fourth note   |  hemidemisemiquaver  |  `1/64`  |
+
+ 
+**Please Note**: the hemidemisemiquaver is also known as semidemisemiquaver
+
 Play the melody you want by specifying the note (from the constants in `musical-notes.h`) and the length.
 Assuming that:
-1. the base time of 4/4
+1. the base time of `4/4`
 2. `4'000 ms = 4 seconds = 1 second * 4 musical measures = 60 BMP` (Beats per Minutes)
 
 Then, the notes' length are:
