@@ -8,19 +8,9 @@ Welcome to the <code>[arduino-mkr-wifi-1010](https://github.com/PitPietro/arduin
 
 ## TODO tasks
 ### TODO n°1
-Implement `const float` for each notes from `c-project`'s last commits
+Try to run a melody and run again with a different BPM rate.
 
 ### TODO n°2
-Create `const float` for each dotted notes.
-```c
-const float DOT_WHOLE = 3/2;
-const float DOT_HALF = 3/4;
-const float DOT_QUARTER = 3/8;
-
-// ...
-```
-
-### TODO n°3
 Evaluate the duration for the `triplets`' notes.
 
 ## TODO projects
